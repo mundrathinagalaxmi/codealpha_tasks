@@ -1,43 +1,16 @@
-print("Welcome to Python Chatbot!")
-print("Type 'bye' to exit the chatbot.")
-
-while True:
-
-    user = input("\nYou: ").lower()
-
-    if user == "hello":
-        print("Bot: Hi! How can I help you?")
-
-    elif user == "how are you":
-        print("Bot: I am fine. Thank you!")
-
-    elif user == "what is your name":
-        print("Bot: I am a Python chatbot.")
-
-    elif user == "what is python":
-        print("Bot: Python is a programming language.")
-
-    elif user == "bye":
-        print("Bot: Goodbye! Have a nice day!")
-        break
-
-    else:
-        print("Bot: Sorry, I don't understand.")to Hangman Game!")
-TASK 1
-
 import random
 
 # Predefined list of words
-words=["Python","computer","student","program","science"]
+words = ["python", "computer", "student", "program", "science"]
 
 # Select a random word
-word=random.choice(words)
+word = random.choice(words)
 
-guessed_letters=[]
-wrong_guesses=0
-max_guesses=6
+guessed_letters = []
+wrong_guesses = 0
+max_guesses = 6
 
-print("welcome to Hangman Game!")
+print("Welcome to Hangman Game!")
 
 while wrong_guesses < max_guesses:
 
